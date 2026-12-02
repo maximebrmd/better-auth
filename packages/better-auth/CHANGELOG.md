@@ -1,5 +1,24 @@
 # better-auth
 
+## 1.7.30
+
+### Patch Changes
+
+- [#13027](https://github.com/better-auth/better-auth/pull/13027) [`bb3c77a`](https://github.com/better-auth/better-auth/commit/bb3c77a8736673b608a7559514a5c8e8b428dae9) Thanks [@bytaesu](https://github.com/bytaesu)! - Admin `updateUser` no longer rejects a user's unchanged username as already taken when the username plugin is enabled. Giving another user the acting admin's username now returns `USERNAME_IS_ALREADY_TAKEN` instead of a database error.
+
+- [#13047](https://github.com/better-auth/better-auth/pull/13047) [`e87736b`](https://github.com/better-auth/better-auth/commit/e87736b97ade5423cd9b6d1d4adf756defbefdcc) Thanks [@jonathansamines](https://github.com/jonathansamines)! - Sending phone number and email OTPs no longer fails with `Model "verification" not found in schema` when verification values are stored only in secondary storage (for example Redis).
+
+- [#13048](https://github.com/better-auth/better-auth/pull/13048) [`b7cae67`](https://github.com/better-auth/better-auth/commit/b7cae67d4eb8bf667e540e3ed0dddbc269db277d) Thanks [@jonathansamines](https://github.com/jonathansamines)! - Apps that store verification only in secondary storage no longer 500 when a flow reserves a verification value. The operation now fails with the documented error that database-backed verification storage is required.
+
+- Updated dependencies []:
+  - @better-auth/core@1.7.30
+  - @better-auth/drizzle-adapter@1.7.30
+  - @better-auth/kysely-adapter@1.7.30
+  - @better-auth/memory-adapter@1.7.30
+  - @better-auth/mongo-adapter@1.7.30
+  - @better-auth/prisma-adapter@1.7.30
+  - @better-auth/telemetry@1.7.30
+
 ## 1.7.29
 
 ### Patch Changes
